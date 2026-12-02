@@ -8,7 +8,7 @@ on:
   push:
     branches:
       - main
-      - claude/english-speaking-practice-app-wJiR3
+      - english-speaking-practice-app
   workflow_dispatch:
 
 permissions:
